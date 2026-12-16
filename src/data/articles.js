@@ -5,6 +5,14 @@ const articleLink = (slug) => `${PUBLISHING_SITE}/articles/${slug}/`;
 
 const ARTICLE_DATA = [
     {
+        slug: "claude-desktop-apps",
+        title: "Make Real Desktop Apps With Claude: 5 Prompts and the Install Steps",
+        excerpt: "Describe an app, install it, and open it from your dock. The focus timer prompt from the reel, five more app prompts, and what to check before you click Allow.",
+        category: "AI tools",
+        date: "Dec 16, 2026",
+        cover: "/articles/claude-desktop-apps/cover.png"
+    },
+    {
         slug: "secure-your-app",
         title: "10 Free Security Tools to Check Your App Before You Launch",
         excerpt: "Leaked keys, vulnerable packages, unsafe code and live-site checks for apps built with Claude Code or Cursor. Ten free open-source tools, what each does and the command to run.",
